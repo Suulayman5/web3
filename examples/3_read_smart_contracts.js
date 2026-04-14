@@ -2,7 +2,7 @@ require("dotenv").config()
 const { ethers } = require("ethers")
 
 // Setup connection
-const URL = `https://eth-mainnet.g.alchemy.com/v2/${process.env.ALCHEMY_API_KEY}`
+const URL = `https://eth-mainnet.g.alchemy.com/v2/${process.env.ALCHEMY_KEY}`
 const provider = new ethers.JsonRpcProvider(URL)
 
 // Define "Application Binary Interface"

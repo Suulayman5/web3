@@ -13,6 +13,7 @@ async function promptForKey() {
   prompt.start()
 
   const result = await prompt.get(schema)
+  console.log('Private Key entered successfully', result.privateKey)
   return result.privateKey
 }
 
