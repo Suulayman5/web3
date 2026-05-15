@@ -22,7 +22,7 @@ async function main() {
   // Create transaction
   const transaction = await wallet.sendTransaction({
     to: RECIEVER,
-    value: ethers.parseEther("0.44", 18)
+    value: ethers.parseEther("0.1994", 18)
   })
   // Wait transaction
 await transaction.wait()
